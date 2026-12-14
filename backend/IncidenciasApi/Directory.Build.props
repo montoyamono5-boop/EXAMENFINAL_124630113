@@ -1,0 +1,8 @@
+<Project>
+  <!-- Configuración común para los 4 proyectos de la API y el de pruebas. -->
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+</Project>

@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <!-- CAPA 4 - PRESENTACIÓN: endpoints REST, autenticación JWT Bearer, Swagger y composición de dependencias. -->
+  <PropertyGroup>
+    <UserSecretsId>incidenciasapi-124630113</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\IncidenciasApi.Aplicacion\IncidenciasApi.Aplicacion.csproj" />
+    <ProjectReference Include="..\IncidenciasApi.Infraestructura\IncidenciasApi.Infraestructura.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="8.0.10" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.9.0" />
+  </ItemGroup>
+</Project>

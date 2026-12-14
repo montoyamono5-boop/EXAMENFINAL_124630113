@@ -1,0 +1,3 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- CAPA 1 - DOMINIO: entidades, enums y excepciones de negocio. No depende de ninguna otra capa ni paquete. -->
+</Project>

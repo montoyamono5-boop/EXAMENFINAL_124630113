@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">Gestión de Incidencias</string>
+    <string name="soporte_tecnico">SOPORTE TÉCNICO</string>
+    <string name="title_gestion">Gestión de\nIncidencias</string>
+    <string name="subtitle_header">Reporta, asigna y resuelve en un solo lugar.</string>
+    <string name="title_login">Iniciar sesión</string>
+    <string name="subtitle_login">Ingresa tus credenciales para continuar</string>
+    <string name="label_usuario">Usuario</string>
+    <string name="label_contrasena">Contraseña</string>
+    <string name="label_recordarme">Recordarme</string>
+    <string name="link_olvidaste">¿Olvidaste tu contraseña?</string>
+    <string name="btn_ingresar">Ingresar</string>
+    <string name="btn_logout">Cerrar Sesión</string>
+    <string name="text_conexion_segura">Conexión segura y cifrada</string>
+    <string name="text_problemas">¿Problemas para ingresar? </string>
+    <string name="link_contacta_soporte">Contacta a soporte</string>
+    <string name="title_incidencias">Incidencias Registradas</string>
+    <string name="empty_incidencias">No hay incidencias registradas</string>
+    <string name="estado_abierta">Abierta</string>
+    <string name="estado_resuelta">Resuelta</string>
+    <string name="btn_nueva_incidencia">Nueva Incidencia</string>
+    <string name="title_crear_incidencia">Nueva Incidencia</string>
+    <string name="title_editar_incidencia">Editar Incidencia</string>
+    <string name="label_titulo">Título</string>
+    <string name="label_descripcion">Descripción</string>
+    <string name="label_estado">Estado</string>
+    <string name="btn_guardar">Guardar</string>
+    <string name="btn_cancelar">Cancelar</string>
+    <string name="btn_eliminar">Eliminar</string>
+    <string name="confirm_delete_title">Confirmar eliminación</string>
+    <string name="confirm_delete_msg">¿Está seguro de que desea eliminar esta incidencia?</string>
+    <string name="btn_marcar_resuelta">Marcar resuelta</string>
+    <string name="btn_reabrir">Reabrir</string>
+    <string name="cargando">Cargando…</string>
+    <string name="iniciando_sesion">Iniciando sesión…</string>
+</resources>

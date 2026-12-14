@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- CAPA 2 - APLICACIÓN: casos de uso, DTOs y contratos (interfaces). Solo depende del Dominio. -->
+  <ItemGroup>
+    <ProjectReference Include="..\IncidenciasApi.Dominio\IncidenciasApi.Dominio.csproj" />
+  </ItemGroup>
+</Project>

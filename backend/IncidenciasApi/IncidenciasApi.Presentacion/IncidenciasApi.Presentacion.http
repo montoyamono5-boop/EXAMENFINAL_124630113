@@ -1,0 +1,60 @@
+### Pruebas manuales desde Visual Studio (botón "Enviar solicitud" sobre cada bloque)
+@base = http://localhost:5080
+
+### 1) SIN token -> 401
+GET {{base}}/api/incidencias
+
+### 2) Login correcto -> 200 + token
+# @name login
+POST {{base}}/api/auth/login
+Content-Type: application/json
+
+{ "usuario": "admin", "password": "Admin2026!" }
+
+### 3) Login incorrecto -> 401
+POST {{base}}/api/auth/login
+Content-Type: application/json
+
+{ "usuario": "admin", "password": "incorrecta" }
+
+@token = {{login.response.body.$.token}}
+
+### 4) Listar -> 200
+GET {{base}}/api/incidencias
+Authorization: Bearer {{token}}
+
+### 5) Crear -> 201
+POST {{base}}/api/incidencias
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{ "titulo": "Monitor parpadea", "descripcion": "El monitor del puesto 12 parpadea al encender." }
+
+### 6) Crear vacío -> 400
+POST {{base}}/api/incidencias
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{ "titulo": "", "descripcion": "" }
+
+### 7) Obtener -> 200 (o 404 si no existe)
+GET {{base}}/api/incidencias/1
+Authorization: Bearer {{token}}
+
+### 8) Actualizar -> 200
+PUT {{base}}/api/incidencias/1
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{ "titulo": "Error 500 al iniciar sesión (editada)", "descripcion": "Se aplicó un parche.", "estado": "Abierta" }
+
+### 9) Cambiar estado -> 200
+PATCH {{base}}/api/incidencias/1/estado
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{ "estado": "Resuelta" }
+
+### 10) Eliminar -> 204 (repetir -> 404)
+DELETE {{base}}/api/incidencias/1
+Authorization: Bearer {{token}}

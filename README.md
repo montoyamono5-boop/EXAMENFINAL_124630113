@@ -251,12 +251,4 @@ git push
 git rev-parse HEAD        # SHA del commit entregado
 ```
 
-### Qué no se sube
 
-- **No hay claves reales.** La clave JWT se genera al arrancar o se define con user-secrets o variables de entorno.
-- `appsettings.Development.json` solo contiene la **cuenta de prueba ficticia** (`admin` / `Admin2026!`), necesaria para reproducir el proyecto.
-- `.gitignore` excluye `bin/`, `obj/`, `.vs/`, `.idea/`, `build/`, `local.properties`, `appsettings.Production.json`, `secrets.json`, `.env` y keystores.
-
-### Video (≈ 2 minutos)
-
-Muestra el 401 sin token (Swagger o curl), y luego en la app los pasos 1 a 8 de §9.3. Sube el video con acceso “cualquiera con el enlace” y comprueba el enlace en una ventana de incógnito.
